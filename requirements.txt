@@ -1,0 +1,10 @@
+# CodeAlpha Task 1 - Basic Network Sniffer
+# requirements.txt
+#
+# Install all dependencies with:
+#   pip install -r requirements.txt
+#
+# Windows users: Also install Npcap from https://npcap.com
+# Linux users:   sudo apt install libpcap-dev
+
+scapy>=2.5.0

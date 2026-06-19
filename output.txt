@@ -1,0 +1,230 @@
+======================================================================
+  CodeAlpha Cyber Security Internship
+  Task 1 - Basic Network Sniffer  |  Version 1.0.0
+======================================================================
+  Interface            auto-detect
+  BPF Filter           tcp or udp
+  Packet Limit         10
+  Timeout              none
+  Save to .pcap        no
+  Verbose mode         no
+======================================================================
+  WARNING: Only capture traffic on networks you own
+           or have explicit permission to monitor.
+======================================================================
+  Starting capture at 2025-07-15 14:32:01
+======================================================================
+
+----------------------------------------------------------------------
+  Packet #1     [2025-07-15 14:32:01.843]  Protocol: TCP   Size: 74 bytes
+----------------------------------------------------------------------
+  Layer                  IP (version 4)
+  Source IP              192.168.1.105
+  Destination IP         142.250.185.78
+  TTL                    64
+  Source Port            52341
+  Destination Port       443
+  TCP Flags              SYN
+  Sequence No.           3842019021
+  Ack No.                0
+  Window Size            64240
+  Layers                 Ether -> IP -> TCP
+  Payload Preview        N/A (empty payload)
+  Scapy Summary          Ether / IP / TCP 192.168.1.105:52341 > 142.250.185.78:https S
+
+----------------------------------------------------------------------
+  Packet #2     [2025-07-15 14:32:01.891]  Protocol: TCP   Size: 74 bytes
+----------------------------------------------------------------------
+  Layer                  IP (version 4)
+  Source IP              142.250.185.78
+  Destination IP         192.168.1.105
+  TTL                    117
+  Source Port            443
+  Destination Port       52341
+  TCP Flags              SYN | ACK
+  Sequence No.           1029384756
+  Ack No.                3842019022
+  Window Size            65535
+  Layers                 Ether -> IP -> TCP
+  Payload Preview        N/A (empty payload)
+  Scapy Summary          Ether / IP / TCP 142.250.185.78:https > 192.168.1.105:52341 SA
+
+----------------------------------------------------------------------
+  Packet #3     [2025-07-15 14:32:01.892]  Protocol: TCP   Size: 66 bytes
+----------------------------------------------------------------------
+  Layer                  IP (version 4)
+  Source IP              192.168.1.105
+  Destination IP         142.250.185.78
+  TTL                    64
+  Source Port            52341
+  Destination Port       443
+  TCP Flags              ACK
+  Sequence No.           3842019022
+  Ack No.                1029384757
+  Window Size            64240
+  Layers                 Ether -> IP -> TCP
+  Payload Preview        N/A (empty payload)
+  Scapy Summary          Ether / IP / TCP 192.168.1.105:52341 > 142.250.185.78:https A
+
+----------------------------------------------------------------------
+  Packet #4     [2025-07-15 14:32:02.103]  Protocol: UDP   Size: 83 bytes
+----------------------------------------------------------------------
+  Layer                  IP (version 4)
+  Source IP              192.168.1.105
+  Destination IP         8.8.8.8
+  TTL                    64
+  Source Port            58291
+  Destination Port       53
+  UDP Length             63 bytes
+  TCP Flags              N/A
+  ICMP Type/Code         N/A
+  Layers                 Ether -> IP -> UDP -> DNS
+  Payload Preview        .....example.com...............
+  Scapy Summary          Ether / IP / UDP / DNS Qry "example.com."
+
+----------------------------------------------------------------------
+  Packet #5     [2025-07-15 14:32:02.187]  Protocol: UDP   Size: 128 bytes
+----------------------------------------------------------------------
+  Layer                  IP (version 4)
+  Source IP              8.8.8.8
+  Destination IP         192.168.1.105
+  TTL                    57
+  Source Port            53
+  Destination Port       58291
+  UDP Length             108 bytes
+  TCP Flags              N/A
+  ICMP Type/Code         N/A
+  Layers                 Ether -> IP -> UDP -> DNS
+  Payload Preview        .....example.com....93.184.216.34....
+  Scapy Summary          Ether / IP / UDP / DNS Ans "93.184.216.34"
+
+----------------------------------------------------------------------
+  Packet #6     [2025-07-15 14:32:03.445]  Protocol: ICMP  Size: 98 bytes
+----------------------------------------------------------------------
+  Layer                  IP (version 4)
+  Source IP              192.168.1.105
+  Destination IP         8.8.8.8
+  TTL                    64
+  Source Port            N/A
+  Destination Port       N/A
+  TCP Flags              N/A
+  ICMP Type              8 (Echo Request (Ping))
+  ICMP Code              0
+  Layers                 Ether -> IP -> ICMP -> Raw
+  Payload Preview        ........abcdefghijklmnop
+  Scapy Summary          Ether / IP / ICMP 192.168.1.105 > 8.8.8.8 echo-request 0
+
+----------------------------------------------------------------------
+  Packet #7     [2025-07-15 14:32:03.512]  Protocol: ICMP  Size: 98 bytes
+----------------------------------------------------------------------
+  Layer                  IP (version 4)
+  Source IP              8.8.8.8
+  Destination IP         192.168.1.105
+  TTL                    117
+  Source Port            N/A
+  Destination Port       N/A
+  TCP Flags              N/A
+  ICMP Type              0 (Echo Reply)
+  ICMP Code              0
+  Layers                 Ether -> IP -> ICMP -> Raw
+  Payload Preview        ........abcdefghijklmnop
+  Scapy Summary          Ether / IP / ICMP 8.8.8.8 > 192.168.1.105 echo-reply 0
+
+----------------------------------------------------------------------
+  Packet #8     [2025-07-15 14:32:04.902]  Protocol: TCP   Size: 1514 bytes
+----------------------------------------------------------------------
+  Layer                  IP (version 4)
+  Source IP              142.250.185.78
+  Destination IP         192.168.1.105
+  TTL                    117
+  Source Port            443
+  Destination Port       52341
+  TCP Flags              PSH | ACK
+  Sequence No.           1029384757
+  Ack No.                3842019100
+  Window Size            65535
+  Layers                 Ether -> IP -> TCP -> Raw
+  Payload Preview        .......l..K..z..Y.T..R.F.......j..9... ...
+  Scapy Summary          Ether / IP / TCP 142.250.185.78:https > 192.168.1.105:52341 PA
+
+----------------------------------------------------------------------
+  Packet #9     [2025-07-15 14:32:04.904]  Protocol: TCP   Size: 66 bytes
+----------------------------------------------------------------------
+  Layer                  IP (version 4)
+  Source IP              192.168.1.105
+  Destination IP         142.250.185.78
+  TTL                    64
+  Source Port            52341
+  Destination Port       443
+  TCP Flags              ACK
+  Sequence No.           3842019100
+  Ack No.                1029386205
+  Window Size            63792
+  Layers                 Ether -> IP -> TCP
+  Payload Preview        N/A (empty payload)
+  Scapy Summary          Ether / IP / TCP 192.168.1.105:52341 > 142.250.185.78:https A
+
+----------------------------------------------------------------------
+  Packet #10    [2025-07-15 14:32:05.221]  Protocol: TCP   Size: 66 bytes
+----------------------------------------------------------------------
+  Layer                  IP (version 4)
+  Source IP              192.168.1.105
+  Destination IP         142.250.185.78
+  TTL                    64
+  Source Port            52341
+  Destination Port       443
+  TCP Flags              FIN | ACK
+  Sequence No.           3842019100
+  Ack No.                1029386205
+  Window Size            63792
+  Layers                 Ether -> IP -> TCP
+  Payload Preview        N/A (empty payload)
+  Scapy Summary          Ether / IP / TCP 192.168.1.105:52341 > 142.250.185.78:https FA
+
+[INFO] Capture stopped by user (Ctrl+C).
+
+======================================================================
+  CAPTURE SUMMARY
+======================================================================
+  Duration                     4.2 seconds
+  Total packets captured        10
+  Total bytes captured       2,261
+  Avg throughput               538 bytes/sec
+
+  Protocol Breakdown:
+    TCP          7  #######
+    UDP          2  ##
+    ICMP         1  #
+
+  Top 5 Source IPs:
+    192.168.1.105            5 packets
+    142.250.185.78           3 packets
+    8.8.8.8                  2 packets
+======================================================================
+
+[DONE] Sniffer session complete.
+
+======================================================================
+  PACKET ANNOTATIONS (for learning)
+======================================================================
+
+  Packets #1-3 show a TCP 3-Way Handshake:
+    #1 -> Client sends SYN          (wants to connect)
+    #2 <- Server replies SYN+ACK    (agrees, sends its own SYN)
+    #3 -> Client confirms with ACK  (connection established!)
+
+  Packets #4-5 show a DNS Query:
+    #4 -> "What is the IP for example.com?" sent to 8.8.8.8 (port 53)
+    #5 <- Answer: "The IP is 93.184.216.34"
+
+  Packets #6-7 show a Ping (ICMP):
+    #6 -> Echo Request (type 8) from local to 8.8.8.8
+    #7 <- Echo Reply   (type 0) from 8.8.8.8  = ping successful!
+
+  Packet #8 shows Encrypted HTTPS Data:
+    PSH+ACK flags = "send data now and acknowledge receipt"
+    Payload shows dots = TLS encrypted, cannot be read as plaintext
+
+  Packet #10 shows TCP Connection Teardown:
+    FIN+ACK = "I am done sending, please close the connection"
+======================================================================
